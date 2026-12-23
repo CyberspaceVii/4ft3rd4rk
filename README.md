@@ -9,6 +9,25 @@ late-night screensavers of the 1990s.
 
 ![4ft3rd4rk](assets/screenshot.png)
 
+## Running it directly
+
+Once the program is installed (see [XScreenSaver](#xscreensaver-x11) for the build steps), you can
+run it on its own:
+
+```sh
+4ft3rd4rk                        # fullscreen
+4ft3rd4rk --window --count 12    # in a window, with 12 toasters
+```
+
+| Option | Default | |
+| --- | --- | --- |
+| `--count N` | 7 | Number of toasters, 1 to 50 |
+| `--speed N` | 1 | Animation speed, 0.1 to 3 |
+| `--window` | | Open in a resizable window |
+| `--seed N` | random | Repeat the same flight paths |
+
+`4ft3rd4rk --help` lists the rest.
+
 ## Which download?
 
 Wayland desktops have no common screensaver system, so there is a separate
@@ -138,22 +157,6 @@ listener {
 ```
 
 Move the mouse or press a key to exit. To uninstall, run `sudo make uninstall`.
-
-## Running it directly
-
-```sh
-4ft3rd4rk                        # fullscreen
-4ft3rd4rk --window --count 12    # in a window, with 12 toasters
-```
-
-| Option | Default | |
-| --- | --- | --- |
-| `--count N` | 7 | Number of toasters, 1 to 50 |
-| `--speed N` | 1 | Animation speed, 0.1 to 3 |
-| `--window` | | Open in a resizable window |
-| `--seed N` | random | Repeat the same flight paths |
-
-`4ft3rd4rk --help` lists the rest.
 
 ## License
 
