@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "cyberspace7",
+                "Website": "https://cyberspace7.org"
+            }
+        ],
+        "Description": "Winged toasters dive into a crimson tub and go out with a blue zap. Desktop wallpaper or lock screen.",
+        "Icon": "preferences-desktop-screensaver",
+        "Id": "org.cyberspace7.4ft3rd4rk",
+        "License": "WTFPL",
+        "Name": "4ft3rd4rk",
+        "Version": "@VERSION@",
+        "Website": "https://github.com/CyberspaceVii/4ft3rd4rk"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

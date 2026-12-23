@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="Count" type="Int">
+      <label>Number of toasters</label>
+      <default>7</default>
+      <min>1</min>
+      <max>50</max>
+    </entry>
+    <entry name="Speed" type="Double">
+      <label>Animation speed multiplier</label>
+      <default>1.0</default>
+      <min>0.1</min>
+      <max>3.0</max>
+    </entry>
+  </group>
+</kcfg>

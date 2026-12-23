@@ -1,0 +1,9 @@
+{
+    "uuid": "4ft3rd4rk@cyberspace7.org",
+    "name": "4ft3rd4rk",
+    "description": "An idle screensaver: winged toasters dive into a crimson tub and go out with a blue zap. Any input dismisses it. It does not lock the session.",
+    "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+    "url": "https://github.com/CyberspaceVii/4ft3rd4rk",
+    "settings-schema": "org.gnome.shell.extensions.4ft3rd4rk",
+    "version-name": "@VERSION@"
+}

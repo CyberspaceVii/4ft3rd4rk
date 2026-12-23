@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<screensaver name="4ft3rd4rk" _label="4ft3rd4rk">
+
+  <command arg="--root"/>
+
+  <number id="count" type="slider" arg="--count %"
+          _label="Toasters" _low-label="Few" _high-label="Swarm"
+          low="1" high="50" default="7"/>
+
+  <number id="speed" type="slider" arg="--speed %"
+          _label="Speed" _low-label="Lazy" _high-label="Frantic"
+          low="0.1" high="3.0" default="1.0"/>
+
+  <_description>
+Winged toasters fly toward a crimson bathtub, spiral down into it and go out
+in a blue electric zap. A cyberspace7 homage to the late-night screensavers
+of the 1990s.
+
+https://github.com/CyberspaceVii/4ft3rd4rk
+  </_description>
+</screensaver>
